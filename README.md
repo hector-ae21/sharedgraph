@@ -10,8 +10,9 @@ coding agent, without building them again.
 - **Nothing is sent to a model unless the project allows it.** The default is local analysis.
 - **Graphs are checked before they are shared.** A graph that holds what looks like a secret is
   not published, and graphs can be signed.
-- **No telemetry.** Sharedgraph talks to your Git remotes and nothing else. The counts of
-  [`stats`](#local-counts) stay on your computer.
+- **No telemetry.** Sharedgraph talks to your Git remotes and, for projects that follow their
+  [protected branches](docs/en/guides/protected-branches.md), to the API of their host. The counts
+  of [`stats`](#local-counts) stay on your computer.
 
 ## Requirements
 

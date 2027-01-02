@@ -46,6 +46,7 @@ a reader accept an unsigned graph when the policy of that reader is `require`.
 | --- | --- | --- |
 | The graph, its report and its metadata | The store | `publish` and `sync` |
 | `sharedgraph.yml`, the README and the job | The store | Commands that change the list |
+| The path of a project and a credential for its host | The API of that host | `sync` and `publish`, for a project that follows its [protected branches](../../guides/protected-branches.md) |
 | Documents, papers and images of a project | The model that the project names | `build` and `sync`, after agreement |
 | Names of a store | A folder that you choose | `site` |
 

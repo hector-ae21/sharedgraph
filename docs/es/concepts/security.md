@@ -60,9 +60,11 @@ lo que contenían esos ficheros.
 <a id="what-leaves-your-computer"></a>
 ## Qué sale de tu equipo
 
-No hay telemetría. Sharedgraph habla con tus remotos de Git y con nada más, salvo con un
-[modelo](../guides/privacy-and-models.md) que permitas. En Windows, el servidor MCP no abre
-carpetas de red salvo que se haya arrancado en una.
+No hay telemetría. Sharedgraph habla con tus remotos de Git y, para los proyectos que siguen sus
+[ramas protegidas](../guides/protected-branches.md), con la API de su servidor. Solo envía
+contenido a un [modelo](../guides/privacy-and-models.md) cuando lo permites. En Windows, el
+servidor MCP no abre carpetas de red salvo que se haya arrancado en una. La
+[política de privacidad](../reference/privacy-policy.md) dice qué se guarda y qué se envía.
 
 Las vulnerabilidades de Git y de los motores quedan fuera de lo que cubre Sharedgraph, igual que
 quién puede escribir en tu almacén. Informa de una vulnerabilidad mediante el

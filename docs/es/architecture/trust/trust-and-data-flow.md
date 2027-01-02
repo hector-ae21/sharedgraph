@@ -51,6 +51,7 @@ que acepte un grafo sin firmar cuando su política es `require`.
 | --- | --- | --- |
 | El grafo, su informe y sus metadatos | El almacén | `publish` y `sync` |
 | `sharedgraph.yml`, el README y la tarea | El almacén | Los comandos que cambian la lista |
+| La ruta de un proyecto y una credencial para su servidor | La API de ese servidor | `sync` y `publish`, para un proyecto que sigue sus [ramas protegidas](../../guides/protected-branches.md) |
 | Documentos, artículos e imágenes de un proyecto | El modelo que nombra el proyecto | `build` y `sync`, tras el acuerdo |
 | Los nombres de un almacén | Una carpeta que tú eliges | `site` |
 

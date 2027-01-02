@@ -52,9 +52,11 @@ Backups of agent configuration files under it hold whatever those files held.
 
 ## What leaves your computer
 
-There is no telemetry. Sharedgraph talks to your Git remotes and nothing else, except for a
-[model](../guides/privacy-and-models.md) that you allow. On Windows, the MCP server does not open
-network folders unless it was started in one.
+There is no telemetry. Sharedgraph talks to your Git remotes and, for projects that follow their
+[protected branches](../guides/protected-branches.md), to the API of their host. It sends content
+to a [model](../guides/privacy-and-models.md) only when you allow one. On Windows, the MCP server
+does not open network folders unless it was started in one. The
+[privacy policy](../reference/privacy-policy.md) says what is kept and sent.
 
 Vulnerabilities in Git and in the engines are outside what Sharedgraph covers, and so is who can
 write to your store. Report a vulnerability through
