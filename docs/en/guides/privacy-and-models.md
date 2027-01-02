@@ -63,9 +63,12 @@ Before that, a [secret scan](secrets.md) reads the graph and its report.
 
 ## What Sharedgraph never does
 
-- It sends no telemetry. It talks to your Git remotes and nothing else; the
-  [local counts](../reference/configuration.md#local-counts) stay on your computer.
+- It sends no telemetry. It talks to your Git remotes and, for projects that follow their
+  [protected branches](protected-branches.md), to the API of their host, and to a model only as
+  said above. The [local counts](../reference/configuration.md#local-counts) stay on your
+  computer.
 - It writes no files, hooks or Git configuration inside a project.
 - It does not save or print credentials from a remote address.
 
-More in [Security](../concepts/security.md).
+More in [Security](../concepts/security.md) and the
+[privacy policy](../reference/privacy-policy.md).

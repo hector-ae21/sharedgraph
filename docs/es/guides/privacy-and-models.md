@@ -70,9 +70,12 @@ Describen tu código, así que protege el almacén como proteges el código. Ant
 <a id="what-sharedgraph-never-does"></a>
 ## Lo que Sharedgraph nunca hace
 
-- No envía telemetría. Habla con tus remotos de Git y con nada más; los
-  [contadores locales](../reference/configuration.md#local-counts) se quedan en tu equipo.
+- No envía telemetría. Habla con tus remotos de Git y, para los proyectos que siguen sus
+  [ramas protegidas](protected-branches.md), con la API de su servidor, y con un modelo solo como
+  se dice arriba. Los [contadores locales](../reference/configuration.md#local-counts) se quedan
+  en tu equipo.
 - No escribe ficheros, hooks ni configuración de Git dentro de un proyecto.
 - No guarda ni imprime credenciales de una dirección remota.
 
-Más en [Seguridad](../concepts/security.md).
+Más en [Seguridad](../concepts/security.md) y en la
+[política de privacidad](../reference/privacy-policy.md).

@@ -7,6 +7,10 @@ project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- A [privacy policy](https://docs.harrechea.dev/sharedgraph/reference/privacy-policy/).
+
 ## [1.3.1] - 2026-12-29
 
 ### Added
